@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+:root {
+  --background: #050914;
+  --foreground: #f8fbff;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-plex-sans);
+  --font-mono: var(--font-plex-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-plex-sans), sans-serif;
+}
+
+::selection {
+  background: rgba(56, 189, 248, 0.35);
+  color: #ffffff;
+}
+
+a,
+button {
+  transition:
+    color 180ms ease,
+    border-color 180ms ease,
+    background-color 180ms ease,
+    transform 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.section-shell {
+  margin-inline: auto;
+  max-width: 80rem;
+  padding: 5rem 1.5rem;
+}
+
+@media (min-width: 640px) {
+  .section-shell {
+    padding-inline: 2rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .section-shell {
+    padding-inline: 2.5rem;
+  }
+}
+
+.technical-panel {
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  border-radius: 8px;
+  background:
+    linear-gradient(145deg, rgba(15, 23, 42, 0.92), rgba(8, 14, 28, 0.78)),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  box-shadow: 0 20px 80px rgba(0, 0, 0, 0.32);
+}
+
+.technical-panel:hover {
+  border-color: rgba(103, 232, 249, 0.42);
+  box-shadow: 0 24px 90px rgba(8, 47, 73, 0.42);
+}
+
+.button-primary,
+.button-secondary {
+  display: inline-flex;
+  min-height: 3rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  padding: 0.75rem 1.2rem;
+  font-weight: 600;
+}
+
+.button-primary {
+  background: #38bdf8;
+  color: #04111f;
+  box-shadow: 0 14px 36px rgba(56, 189, 248, 0.22);
+}
+
+.button-primary:hover {
+  background: #7dd3fc;
+  transform: translateY(-1px);
+}
+
+.button-secondary {
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.06);
+  color: #f8fbff;
+}
+
+.button-secondary:hover {
+  border-color: rgba(125, 211, 252, 0.7);
+  background: rgba(125, 211, 252, 0.12);
+  transform: translateY(-1px);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid rgba(125, 211, 252, 0.28);
+  border-radius: 999px;
+  background: rgba(8, 47, 73, 0.48);
+  padding: 0.45rem 0.7rem;
+  color: #dff7ff;
+  font-family: var(--font-plex-mono), monospace;
+  font-size: 0.75rem;
+  line-height: 1rem;
+}
